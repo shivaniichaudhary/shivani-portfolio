@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Professional Portfolio</title>
+    
+    <!-- Internal CSS for basic styling -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            /* Applying background color and text color */
+            background-color: #f4f4f9; 
+            color: #333;
+        }
+
+        header {
+            background-color: #4a90e2; /* Header background color */
+            color: white;
+            padding: 1em 0;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffcc00;
+        }
+
+        section {
+            padding: 30px;
+            margin: 30px auto;
+            max-width: 900px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #4a90e2;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+            border-collapse: collapse;
+            padding: 12px;
+            text-align: left;
+        }
+        
+        table {
+            width: 100%;
+            margin-top: 15px;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        thead tr {
+            background-color: #f0f0f5;
+        }
+
+        .skill-level {
+            display: block;
+            height: 12px;
+            background-color: #d1d1d1;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .skill-bar {
+            height: 100%;
+            background-color: #5cb85c;
+            border-radius: 6px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+            background-color: #333;
+            color: white;
+            width: 100%;
+        }
+
+        footer a {
+            color: #ffcc00;
+            text-decoration: none;
+        }
+
+        /* Form styling */
+        form div {
+            margin-bottom: 15px;
+        }
+        form label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        form input[type="text"], 
+        form input[type="email"], 
+        form textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box; /* Ensures padding doesn't expand the element */
+        }
+        form textarea {
+            resize: vertical;
+        }
+        .submit-btn {
+            background-color: #5cb85c; 
+            color: white; 
+            padding: 12px 20px; 
+            border: none; 
+            border-radius: 5px; 
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .submit-btn:hover {
+            background-color: #4cae4c;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Semantic Header with Navigation and Internal Links -->
+    <header id="top">
+        <h1 style="color: #ffcc00; margin-bottom: 5px;">My Professional Portfolio</h1>
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#gallery">Image</a> |
+            <a href="#skills">Skills</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>👋 About Me</h2>
+        <p>Hello! I am a passionate aspiring developer focused on **full-stack** development.</p>
+        <p>
+            I believe in building efficient and *user-friendly* applications. This portfolio showcases my journey and commitment to learning.
+            <br>
+            I also enjoy reading classic literature in my free time.
+        </p>
+        <!-- External Link -->
+        <p>Follow my work here: <a href="https://github.com/yourusername" target="_blank" style="text-decoration: underline; color: #4a90e2; font-weight: bold;">My GitHub Profile</a></p>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <h2>🖼️ My Profile Image</h2>
+        <p>This is a placeholder for your professional image. Remember to upload your `profile_pic.jpg` file to the same repository root.</p>
+        
+        <!-- Image with appropriate size and alt text -->
+        <!-- NOTE: Ensure you replace the placeholder with your actual image file (named 'profile_pic.jpg') -->
+        <img 
+            src="https://placehold.co/200x200/4a90e2/ffffff?text=Your+Pic" 
+            alt="Professional headshot of the developer" 
+            width="200" 
+            height="200"
+            style="border-radius: 50%; border: 5px solid #4a90e2; display: block; margin: 20px auto;"
+            onerror="this.onerror=null;this.src='https://placehold.co/200x200/4a90e2/ffffff?text=Image+Missing';"
+        >
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>🛠️ Skills & Strengths</h2>
+        <!-- Skill Table -->
+        <table>
+            <caption>Technical Skills Proficiency</caption>
+            <thead>
+                <tr>
+                    <th>Skill</th>
+                    <th>Proficiency</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>HTML & CSS</td>
+                    <td><span class="skill-level"><span class="skill-bar" style="width: 90%;"></span></span> 90%</td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td><span class="skill-level"><span class="skill-bar" style="width: 75%;"></span></span> 75%</td>
+                </tr>
+                <tr>
+                    <td>Python</td>
+                    <td><span class="skill-level"><span class="skill-bar" style="width: 60%;"></span></span> 60%</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <!-- Ordered List (Strengths) -->
+        <h3>My Strengths (Strong Points)</h3>
+        <ol>
+            <li>Problem Solving</li>
+            <li>Attention to Detail</li>
+            <li>Continuous Learning</li>
+        </ol>
+
+        <!-- Unordered List (Hobbies) -->
+        <h3>Hobbies</h3>
+        <ul>
+            <li>Hiking and Photography</li>
+            <li>Playing Chess</li>
+            <li>Learning new programming languages</li>
+        </ul>
+    </section>
+
+    <!-- Media and Canvas Section -->
+    <section>
+        <h2>🎬 Media & Canvas Demonstration</h2>
+        
+        <!-- Audio Embed -->
+        <h3>Background Audio</h3>
+        <audio controls loop>
+            <!-- NOTE: Placeholder: Replace with your actual audio file URL/path -->
+            <source src="placeholder_audio.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+        
+        <!-- Video Embed -->
+        <h3>Introduction Clip (Placeholder)</h3>
+        <video controls width="300" height="200" style="display: block; margin: 15px 0;">
+            <!-- NOTE: Placeholder: Replace with your actual video file URL/path -->
+            <source src="placeholder_video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        
+        <!-- Canvas Element -->
+        <h3>Simple Canvas Drawing (JavaScript)</h3>
+        <canvas id="myCanvas" width="150" height="100" style="border: 2px solid #4a90e2; border-radius: 5px; display: block;"></canvas>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact">
+        <h2>✉️ Contact Me</h2>
+        <!-- Simple Contact Form (Action is placeholder and won't work without a backend) -->
+        <form action="#" method="POST">
+            <div>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 My Professional Portfolio | <a href="#top">Back to Top</a></p>
+    </footer>
+    
+    <!-- JavaScript for Canvas Drawing -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const canvas = document.getElementById('myCanvas');
+            // Check if the browser supports canvas
+            if (canvas.getContext) {
+                const ctx = canvas.getContext('2d');
+
+                // Draw a simple green circle
+                ctx.beginPath();
+                // arc(x, y, radius, startAngle, endAngle)
+                ctx.arc(75, 50, 40, 0, 2 * Math.PI); 
+                ctx.fillStyle = '#5cb85c'; // Green fill
+                ctx.fill();
+                ctx.strokeStyle = '#4cae4c'; // Darker green stroke
+                ctx.lineWidth = 3;
+                ctx.stroke();
+
+            } else {
+                console.error("Canvas not supported by this browser.");
+            }
+        });
+    </script>
+
+</body>
+</html>
